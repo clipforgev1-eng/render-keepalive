@@ -12,4 +12,4 @@ jobs:
     steps:
       - name: Ping Render service to keep it awake
         run: |
-          curl -fsS https://clipforge-freellmapi.onrender.com/api/ping || exit 1
+          curl -fsS https://clipforge-freellmapi-us.onrender.com/api/ping || exit 1
